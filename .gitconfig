@@ -1,0 +1,7 @@
+# This is Git's per-user configuration file.
+[user]
+	name = Vivek Ranjan Sahoo
+	email = vivek.ncc19@gmail.com
+# Please adapt and uncomment the following lines:
+#	name = msVivekRanjan
+#	email = vivek.ncc19@gmail.com
